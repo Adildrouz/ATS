@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "functions": {
+    "api/openai/index.js": {
+      "maxDuration": 30
+    },
+    "api/deepseek/index.js": {
+      "maxDuration": 30
+    }
+  }
+}

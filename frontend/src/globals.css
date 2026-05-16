@@ -1,0 +1,83 @@
+@import 'tailwindcss';
+
+/* Design tokens */
+:root {
+  --bg: #ffffff;
+  --fg: #0a0a0a;
+  --muted: #6b7280; /* gray-500 */
+  --border: #e5e7eb; /* gray-200 */
+}
+
+@layer base {
+  html, body {
+    @apply bg-white text-gray-900 antialiased;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background: var(--bg);
+    color: var(--fg);
+    letter-spacing: -0.01em;
+  }
+
+  h1 { @apply text-4xl md:text-6xl font-bold tracking-tight text-gray-900; }
+  h2 { @apply text-3xl md:text-4xl font-semibold tracking-tight text-gray-900; }
+  h3 { @apply text-2xl font-semibold tracking-tight text-gray-900; }
+  h4 { @apply text-xl font-semibold text-gray-900; }
+  p  { @apply text-gray-700 leading-relaxed; }
+
+  a { @apply transition-colors duration-200; }
+  a:focus-visible, button:focus-visible { @apply outline-none ring-4 ring-blue-100; }
+
+  /* FAQ / accordions Apple-like */
+  details { @apply rounded-2xl border border-white/50 bg-white/70 backdrop-blur shadow-sm; }
+  summary { @apply cursor-pointer list-none p-5 md:p-6 text-lg font-semibold text-gray-900 flex items-center justify-between; }
+}
+
+/* Animations personnalisées pour le hero */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-20px) rotate(2deg);
+  }
+}
+
+@keyframes float-delayed {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-15px) rotate(-1deg);
+  }
+}
+
+@keyframes float-slow {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(1deg);
+  }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+.animate-float-delayed {
+  animation: float-delayed 8s ease-in-out infinite 2s;
+}
+
+.animate-float-slow {
+  animation: float-slow 10s ease-in-out infinite 1s;
+} 
+
+@layer components {
+  .btn-primary { @apply inline-flex items-center justify-center px-6 py-3 rounded-xl bg-blue-600 text-white font-semibold hover:bg-blue-700 transition-colors; }
+  .btn-secondary { @apply inline-flex items-center justify-center px-6 py-3 rounded-xl bg-gray-900 text-white font-semibold hover:bg-black; }
+  .btn-ghost { @apply inline-flex items-center justify-center px-6 py-3 rounded-xl bg-white/70 text-gray-900 border border-gray-200 hover:bg-white; }
+
+  .card { @apply rounded-2xl border bg-white p-6 shadow-sm; }
+  .glass-card { @apply rounded-3xl border border-white/40 bg-white/60 backdrop-blur-xl shadow-sm; }
+}

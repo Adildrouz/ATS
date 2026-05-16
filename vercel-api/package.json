@@ -1,0 +1,16 @@
+{
+  "name": "cvboost-api",
+  "version": "1.0.0",
+  "description": "API serverless pour CVBoost",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "echo 'No build needed for serverless functions'"
+  },
+  "dependencies": {
+    "@vercel/node": "^3.0.0"
+  },
+  "devDependencies": {
+    "vercel": "^32.0.0"
+  }
+}

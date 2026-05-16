@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /admin
+Disallow: /api
+Disallow: /drafts
+Allow: /
+Sitemap: https://cvboost.be/sitemap.xml

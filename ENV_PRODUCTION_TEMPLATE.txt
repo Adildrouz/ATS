@@ -1,0 +1,29 @@
+# Variables d'environnement production — CVBoost
+# Copier vers frontend/.env.local avant build (ne jamais commiter .env.local)
+
+# =============================================================================
+# IA — côté serveur uniquement (api.php sur Infomaniak)
+# =============================================================================
+OPENAI_API_KEY=
+DEEPSEEK_API_KEY=
+
+# URLs proxy appelées par le frontend (export statique)
+NEXT_PUBLIC_OPENAI_PROXY_URL=/api.php?provider=openai
+NEXT_PUBLIC_DEEPSEEK_PROXY_URL=/api.php?provider=deepseek
+
+# En dev Next.js local, utiliser par exemple :
+# NEXT_PUBLIC_OPENAI_PROXY_URL=/api/openai
+# NEXT_PUBLIC_DEEPSEEK_PROXY_URL=/api/deepseek
+
+# =============================================================================
+# PayPal
+# =============================================================================
+NEXT_PUBLIC_PAYPAL_CLIENT_ID=
+NEXT_PUBLIC_PAYPAL_ENVIRONMENT=sandbox
+# Secret PayPal : serveur uniquement, jamais NEXT_PUBLIC_
+PAYPAL_CLIENT_SECRET=
+
+# =============================================================================
+# Analytics (optionnel)
+# =============================================================================
+NEXT_PUBLIC_GA_ID=

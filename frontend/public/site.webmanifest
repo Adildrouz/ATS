@@ -1,0 +1,40 @@
+{
+  "name": "CV Belgique 2024 - Générateur IA Expert",
+  "short_name": "CV Belgique IA",
+  "description": "Créez votre CV parfait avec notre IA spécialisée dans le marché belge. Optimisation ATS, métiers en tension, conseils experts.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "fr-BE",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable any"
+    }
+  ],
+  "categories": ["productivity", "business", "utilities"],
+  "shortcuts": [
+    {
+      "name": "Créer un CV",
+      "short_name": "Nouveau CV",
+      "description": "Commencer la création d'un nouveau CV",
+      "url": "/?action=create"
+    },
+    {
+      "name": "Guide CV Belgique",
+      "short_name": "Guide",
+      "description": "Consulter le guide complet CV Belgique 2024",
+      "url": "/guide-cv-belgique-2024"
+    }
+  ],
+  "related_applications": [],
+  "prefer_related_applications": false,
+  "edge_side_panel": {
+    "preferred_width": 400
+  }
+} 
